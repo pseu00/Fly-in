@@ -1,0 +1,9 @@
+# High capacities everywhere
+nb_drones: 30
+start_hub: start 0 0 [color=green max_drones=1]
+hub: wide1 1 0 [color=blue max_drones=10]
+hub: wide2 2 0 [zone=restricted color=red max_drones=10]
+end_hub: end 3 0 [color=yellow max_drones=1]
+connection: start-wide1 [max_link_capacity=10]
+connection: wide1-wide2 [max_link_capacity=10]
+connection: wide2-end [max_link_capacity=10]

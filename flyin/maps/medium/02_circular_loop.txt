@@ -1,0 +1,18 @@
+# Medium 2 - circular loop, 6 drones (target <= 15 turns)
+nb_drones: 6
+start_hub: start 0 2 [color=green]
+hub: ring1 1 2 [color=yellow max_drones=2]
+hub: ring2 2 1 [color=blue]
+hub: ring3 3 1 [color=blue]
+hub: ring4 4 2 [color=yellow max_drones=2]
+hub: ring5 3 3 [color=purple]
+hub: ring6 2 3 [color=purple]
+end_hub: goal 5 2 [color=red]
+connection: start-ring1 [max_link_capacity=2]
+connection: ring1-ring2
+connection: ring2-ring3
+connection: ring3-ring4
+connection: ring4-ring5
+connection: ring5-ring6
+connection: ring6-ring1
+connection: ring4-goal [max_link_capacity=2]

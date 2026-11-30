@@ -1,0 +1,12 @@
+# Easy 3 - basic capacity, 4 drones (target <= 6 turns)
+nb_drones: 4
+start_hub: start 0 0 [color=green]
+hub: hall 1 0 [color=blue max_drones=2]
+hub: gate 2 0 [color=yellow]
+hub: lobby 3 0 [color=blue max_drones=2]
+end_hub: goal 4 0 [color=red]
+connection: start-hall [max_link_capacity=2]
+connection: hall-gate
+connection: gate-lobby
+connection: hall-lobby
+connection: lobby-goal [max_link_capacity=2]

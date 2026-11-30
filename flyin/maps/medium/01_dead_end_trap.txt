@@ -1,0 +1,25 @@
+# Medium 1 - dead end trap, 5 drones (target <= 12 turns)
+# The priority branch looks attractive but never reaches the goal.
+nb_drones: 5
+start_hub: start 0 0 [color=green]
+hub: corridor 1 0 [color=white max_drones=2]
+hub: trap_entry 2 -2 [zone=priority color=cyan]
+hub: trap_room 3 -2 [zone=priority color=cyan]
+hub: trap_end 4 -2 [color=red]
+hub: path_a 2 0 [color=blue]
+hub: path_b 3 0 [color=blue]
+hub: detour1 2 2 [color=yellow]
+hub: detour2 3 2 [zone=restricted color=orange]
+hub: wall 4 0 [zone=blocked color=gray]
+end_hub: goal 5 0 [color=green]
+connection: start-corridor [max_link_capacity=2]
+connection: corridor-trap_entry
+connection: trap_entry-trap_room
+connection: trap_room-trap_end
+connection: corridor-path_a
+connection: path_a-path_b
+connection: path_b-wall
+connection: path_b-goal
+connection: corridor-detour1
+connection: detour1-detour2
+connection: detour2-goal

@@ -1,0 +1,50 @@
+# Hard 3 - ultimate challenge, 15 drones (target <= 45 turns)
+nb_drones: 15
+start_hub: base 0 5 [color=green]
+hub: north1 1 2 [color=blue]
+hub: north2 2 1 [zone=priority color=cyan]
+hub: north3 3 1 [zone=priority color=cyan]
+hub: north4 4 1 [color=blue]
+hub: north5 5 2 [zone=restricted color=red]
+hub: mid1 1 5 [color=yellow max_drones=2]
+hub: mid2 2 5 [color=yellow]
+hub: mid3 3 5 [zone=restricted color=red max_drones=2]
+hub: mid4 4 5 [color=yellow]
+hub: mid5 5 5 [color=yellow max_drones=2]
+hub: south1 1 8 [color=purple]
+hub: south2 2 9 [color=purple]
+hub: south3 3 9 [zone=blocked color=gray]
+hub: south4 3 8 [color=purple]
+hub: south5 4 9 [color=purple]
+hub: south6 5 8 [color=purple]
+hub: trap1 2 3 [zone=priority color=cyan]
+hub: trap2 3 3 [color=gray]
+hub: hub_final 6 5 [color=orange max_drones=3]
+hub: last_gate 7 5 [color=orange max_drones=2]
+end_hub: target 8 5 [color=green]
+connection: base-north1
+connection: base-mid1 [max_link_capacity=2]
+connection: base-south1
+connection: north1-north2
+connection: north2-north3
+connection: north3-north4
+connection: north4-north5
+connection: north5-hub_final
+connection: north1-trap1
+connection: trap1-trap2
+connection: mid1-mid2 [max_link_capacity=2]
+connection: mid1-trap1
+connection: mid2-mid3 [max_link_capacity=2]
+connection: mid3-mid4
+connection: mid2-north3
+connection: mid4-mid5
+connection: mid5-hub_final [max_link_capacity=2]
+connection: south1-south2
+connection: south2-south3
+connection: south1-south4
+connection: south4-south5
+connection: south5-south6
+connection: south6-mid5
+connection: south6-hub_final
+connection: hub_final-last_gate [max_link_capacity=2]
+connection: last_gate-target [max_link_capacity=2]

@@ -1,0 +1,104 @@
+# 100 drones on a 6x6 grid
+nb_drones: 100
+start_hub: start -1 0 [color=green]
+end_hub: end 6 5 [color=yellow]
+hub: g0_0 0 0 [zone=normal color=blue max_drones=2]
+hub: g0_1 0 1 [zone=normal color=blue max_drones=2]
+hub: g0_2 0 2 [zone=normal color=blue max_drones=2]
+hub: g0_3 0 3 [zone=restricted color=blue max_drones=2]
+hub: g0_4 0 4 [zone=normal color=blue max_drones=2]
+hub: g0_5 0 5 [zone=normal color=blue max_drones=2]
+hub: g1_0 1 0 [zone=normal color=blue max_drones=2]
+hub: g1_1 1 1 [zone=normal color=blue max_drones=2]
+hub: g1_2 1 2 [zone=restricted color=blue max_drones=2]
+hub: g1_3 1 3 [zone=normal color=blue max_drones=2]
+hub: g1_4 1 4 [zone=normal color=blue max_drones=2]
+hub: g1_5 1 5 [zone=normal color=blue max_drones=2]
+hub: g2_0 2 0 [zone=normal color=blue max_drones=2]
+hub: g2_1 2 1 [zone=restricted color=blue max_drones=2]
+hub: g2_2 2 2 [zone=normal color=blue max_drones=2]
+hub: g2_3 2 3 [zone=normal color=blue max_drones=2]
+hub: g2_4 2 4 [zone=normal color=blue max_drones=2]
+hub: g2_5 2 5 [zone=normal color=blue max_drones=2]
+hub: g3_0 3 0 [zone=restricted color=blue max_drones=2]
+hub: g3_1 3 1 [zone=normal color=blue max_drones=2]
+hub: g3_2 3 2 [zone=normal color=blue max_drones=2]
+hub: g3_3 3 3 [zone=normal color=blue max_drones=2]
+hub: g3_4 3 4 [zone=normal color=blue max_drones=2]
+hub: g3_5 3 5 [zone=normal color=blue max_drones=2]
+hub: g4_0 4 0 [zone=normal color=blue max_drones=2]
+hub: g4_1 4 1 [zone=normal color=blue max_drones=2]
+hub: g4_2 4 2 [zone=normal color=blue max_drones=2]
+hub: g4_3 4 3 [zone=normal color=blue max_drones=2]
+hub: g4_4 4 4 [zone=normal color=blue max_drones=2]
+hub: g4_5 4 5 [zone=normal color=blue max_drones=2]
+hub: g5_0 5 0 [zone=normal color=blue max_drones=2]
+hub: g5_1 5 1 [zone=normal color=blue max_drones=2]
+hub: g5_2 5 2 [zone=normal color=blue max_drones=2]
+hub: g5_3 5 3 [zone=normal color=blue max_drones=2]
+hub: g5_4 5 4 [zone=normal color=blue max_drones=2]
+hub: g5_5 5 5 [zone=restricted color=blue max_drones=2]
+connection: start-g0_0 [max_link_capacity=2]
+connection: start-g0_1
+connection: g0_0-g1_0
+connection: g0_0-g0_1
+connection: g0_1-g1_1
+connection: g0_1-g0_2
+connection: g0_2-g1_2
+connection: g0_2-g0_3
+connection: g0_3-g1_3
+connection: g0_3-g0_4
+connection: g0_4-g1_4
+connection: g0_4-g0_5
+connection: g0_5-g1_5
+connection: g1_0-g2_0
+connection: g1_0-g1_1
+connection: g1_1-g2_1
+connection: g1_1-g1_2
+connection: g1_2-g2_2
+connection: g1_2-g1_3
+connection: g1_3-g2_3
+connection: g1_3-g1_4
+connection: g1_4-g2_4
+connection: g1_4-g1_5
+connection: g1_5-g2_5
+connection: g2_0-g3_0
+connection: g2_0-g2_1
+connection: g2_1-g3_1
+connection: g2_1-g2_2
+connection: g2_2-g3_2
+connection: g2_2-g2_3
+connection: g2_3-g3_3
+connection: g2_3-g2_4
+connection: g2_4-g3_4
+connection: g2_4-g2_5
+connection: g2_5-g3_5
+connection: g3_0-g4_0
+connection: g3_0-g3_1
+connection: g3_1-g4_1
+connection: g3_1-g3_2
+connection: g3_2-g4_2
+connection: g3_2-g3_3
+connection: g3_3-g4_3
+connection: g3_3-g3_4
+connection: g3_4-g4_4
+connection: g3_4-g3_5
+connection: g3_5-g4_5
+connection: g4_0-g5_0
+connection: g4_0-g4_1
+connection: g4_1-g5_1
+connection: g4_1-g4_2
+connection: g4_2-g5_2
+connection: g4_2-g4_3
+connection: g4_3-g5_3
+connection: g4_3-g4_4
+connection: g4_4-g5_4
+connection: g4_4-g4_5
+connection: g4_5-g5_5
+connection: g5_0-g5_1
+connection: g5_1-g5_2
+connection: g5_2-g5_3
+connection: g5_3-g5_4
+connection: g5_4-g5_5
+connection: g5_5-end [max_link_capacity=2]
+connection: g5_4-end

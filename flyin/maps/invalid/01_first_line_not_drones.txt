@@ -1,0 +1,2 @@
+hub: a 1 1
+nb_drones: 2

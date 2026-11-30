@@ -1,0 +1,49 @@
+# Hard 1 - maze nightmare, 8 drones (target <= 30 turns)
+nb_drones: 8
+start_hub: entrance 0 0 [color=green]
+hub: m01 1 0 [color=blue]
+hub: m02 2 0 [color=blue]
+hub: m03 3 0 [color=blue]
+hub: m04 4 0 [zone=blocked color=gray]
+hub: m10 0 1 [color=blue]
+hub: m11 1 1 [zone=restricted color=red]
+hub: m12 2 1 [color=blue]
+hub: m13 3 1 [color=blue]
+hub: m14 4 1 [color=blue]
+hub: m20 0 2 [color=blue]
+hub: m21 1 2 [color=blue]
+hub: m22 2 2 [zone=blocked color=gray]
+hub: m23 3 2 [zone=priority color=cyan]
+hub: m24 4 2 [color=blue]
+hub: m30 0 3 [color=blue]
+hub: m31 1 3 [color=blue]
+hub: m32 2 3 [color=blue]
+hub: m33 3 3 [color=blue]
+hub: deadend1 2 -1 [zone=priority color=cyan]
+hub: deadend2 3 -1 [zone=priority color=cyan]
+end_hub: exit 5 3 [color=yellow]
+connection: entrance-m01
+connection: entrance-m10
+connection: m01-m02
+connection: m02-m03
+connection: m03-m04
+connection: m02-deadend1
+connection: deadend1-deadend2
+connection: m03-m13
+connection: m01-m11
+connection: m11-m12
+connection: m12-m13
+connection: m13-m14
+connection: m14-m24
+connection: m13-m23
+connection: m23-m24
+connection: m24-exit
+connection: m10-m20
+connection: m20-m21
+connection: m21-m22
+connection: m20-m30
+connection: m30-m31
+connection: m31-m32
+connection: m32-m33
+connection: m33-m23
+connection: m33-exit

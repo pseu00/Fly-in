@@ -1,0 +1,68 @@
+# Challenger - the impossible dream, 25 drones (reference record: 45 turns)
+nb_drones: 25
+start_hub: origin 0 6 [color=green]
+hub: a1 1 2 [color=blue]
+hub: a2 2 2 [color=blue]
+hub: a3 3 2 [zone=restricted color=red]
+hub: a4 4 2 [color=blue]
+hub: a5 5 2 [zone=restricted color=red]
+hub: a6 6 2 [color=blue]
+hub: b1 1 4 [zone=priority color=cyan]
+hub: b2 2 4 [color=yellow]
+hub: b3 3 4 [zone=priority color=cyan]
+hub: b4 4 4 [color=yellow]
+hub: b5 5 4 [color=yellow]
+hub: b6 6 4 [zone=priority color=cyan]
+hub: c1 1 6 [color=white max_drones=2]
+hub: c2 2 6 [color=white]
+hub: c3 3 6 [zone=restricted color=red max_drones=2]
+hub: c4 4 6 [color=white]
+hub: c5 5 6 [color=white]
+hub: c6 6 6 [color=white]
+hub: d1 1 8 [color=purple]
+hub: d2 2 8 [zone=blocked color=gray]
+hub: d3 2 9 [color=purple]
+hub: d4 3 9 [color=purple]
+hub: d5 4 8 [zone=restricted color=red]
+hub: d6 5 8 [color=purple]
+hub: e1 1 10 [zone=priority color=cyan]
+hub: e2 2 11 [color=gray]
+hub: e3 3 11 [color=gray]
+hub: funnel 7 6 [color=orange max_drones=2]
+hub: needle 8 6 [color=orange]
+end_hub: dream 9 6 [color=gold]
+connection: origin-a1
+connection: origin-b1
+connection: origin-c1 [max_link_capacity=2]
+connection: origin-d1
+connection: origin-e1
+connection: a1-a2
+connection: a2-a3
+connection: a3-a4
+connection: a4-a5
+connection: a5-a6
+connection: a6-funnel
+connection: b1-b2
+connection: b2-b3
+connection: b3-b4
+connection: b4-b5
+connection: b5-b6
+connection: b6-funnel
+connection: a2-b2
+connection: b4-c4
+connection: c1-c2
+connection: c2-c3 [max_link_capacity=2]
+connection: c3-c4
+connection: c4-c5
+connection: c5-c6
+connection: c6-funnel
+connection: d1-d2
+connection: d1-d3
+connection: d3-d4
+connection: d4-d5
+connection: d5-d6
+connection: d6-c6
+connection: e1-e2
+connection: e2-e3
+connection: funnel-needle [max_link_capacity=2]
+connection: needle-dream

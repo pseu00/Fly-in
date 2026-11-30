@@ -1,0 +1,7 @@
+# The end can only be reached through a blocked zone: must fail cleanly
+nb_drones: 3
+start_hub: start 0 0
+hub: wall 1 0 [zone=blocked color=gray]
+end_hub: end 2 0
+connection: start-wall
+connection: wall-end

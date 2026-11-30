@@ -1,0 +1,5 @@
+# One drone, start directly connected to the end
+nb_drones: 1
+start_hub: start 0 0
+end_hub: end 1 0
+connection: start-end

@@ -1,0 +1,18 @@
+# A single-capacity bottleneck with a much longer alternative route
+nb_drones: 10
+start_hub: start 0 0 [color=green]
+hub: neck 1 0 [color=red]
+hub: l1 1 2 [color=blue]
+hub: l2 2 3 [color=blue]
+hub: l3 3 3 [color=blue]
+hub: l4 4 3 [color=blue]
+hub: l5 5 2 [color=blue]
+end_hub: end 6 0 [color=yellow]
+connection: start-neck
+connection: neck-end
+connection: start-l1
+connection: l1-l2
+connection: l2-l3
+connection: l3-l4
+connection: l4-l5
+connection: l5-end
